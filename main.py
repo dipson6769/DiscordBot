@@ -1,5 +1,9 @@
 import discord
 import os
+from dotenv import load_dotenv
+
+# Load .env file
+load_dotenv()
 
 # Load environment variables from .env file
 Bot_Token=os.getenv("Bot_Token")
